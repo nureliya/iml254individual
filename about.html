@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>About Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- AIRPLANE SOUND EFFECT -->
+<audio autoplay>
+<source src="audio/airplane.mp3" type="audio/mpeg">
+Your browser does not support audio.
+</audio>
+
+<!-- FLOATING STARS -->
+<div class="floating-stars">
+<span>✦</span>
+<span>✧</span>
+<span>✦</span>
+<span>✧</span>
+<span>✦</span>
+<span>✧</span>
+<span>✦</span>
+<span>✧</span>
+<span>✦</span>
+<span>✧</span>
+</div>
+
+<!-- NAVIGATION BAR -->
+<div class="about-hero">
+
+<table width="85%" align="center" cellpadding="10" border="0">
+<tr>
+<td>
+<img src="images/gambarformal.jpeg" width="35" height="35" style="border-radius: 50%; object-fit: cover;">
+</td>
+
+<td><a href="index.html">HOME</a></td>
+<td><a href="about.html" class="active">ABOUT ME</a></td>
+<td><a href="interests.html">INTERESTS</a></td>
+<td><a href="education.html">EDUCATION</a></td>
+<td><a href="experience.html">EXPERIENCE</a></td>
+<td><a href="family.html">MY FAMILY</a></td>
+<td><a href="friends.html">MY FRIENDS</a></td>
+</tr>
+</table>
+
+<h1 class="about-title">୨୧ The Girl Behind the Universe ୨୧</h1>
+
+<!-- INTRODUCTION -->
+<table width="97%" align="center" cellpadding="15" border="0">
+<tr>
+<td width="33%">
+<video class="intro-video" autoplay muted playsinline controls>
+<source src="video/vidyyy.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</td>
+
+<td>
+<h2>Hello, I'm Yaya !</h2>
+
+<p>
+A little introduction about myself,
+my background and the things that
+make me who I am.
+</p>
+</td>
+</tr>
+</table>
+
+</div>
+
+<!-- PERSONAL DETAILS -->
+<div class="about-content">
+
+<table width="100%" cellpadding="15" border="0">
+<tr>
+<td width="27%">
+<img src="images/me6.jpg" class="details-picture">
+</td>
+
+<td>
+<div class="details-box">
+
+<h2>Personal Details</h2>
+
+<table width="100%" cellpadding="10" border="0">
+<tr>
+<td><b>Name</b></td>
+<td>Nur Eliya Azzahra Binti Mohd Hanif</td>
+</tr>
+
+<tr>
+<td><b>Date of Birth</b></td>
+<td>14th August 2006</td>
+</tr>
+
+<tr>
+<td><b>Place of Birth</b></td>
+<td>Hospital Kuala Lumpur</td>
+</tr>
+
+<tr>
+<td><b>Hometown</b></td>
+<td>Perak</td>
+</tr>
+
+<tr>
+<td><b>Nationality</b></td>
+<td>Malaysian</td>
+</tr>
+</table>
+
+</div>
+</td>
+</tr>
+</table>
+
+<!-- PERSONALITY -->
+<div class="personality-box">
+
+<table width="100%" cellpadding="10" border="0">
+<tr>
+<td width="28%">
+<img src="images/me2.jpg">
+</td>
+
+<td>
+<h2>My Personality</h2>
+
+<p>
+I would describe myself as an introverted,
+practical and curious person. I may appear
+quiet or reserved when meeting new people,
+but I become more talkative and comfortable
+once I get to know them better.
+
+I enjoy learning new things, staying organised
+and completing tasks according to my plans.
+I also consider myself a thoughtful person
+who likes to think carefully before making
+decisions. Although I sometimes tend to
+overthink, I always try to learn from my
+experiences and improve myself.
+</p>
+</td>
+</tr>
+</table>
+
+</div>
+
+<!-- MY AMBITION -->
+<div class="ambition-box">
+
+<table width="100%" cellpadding="10" border="0">
+<tr>
+<td width="28%">
+<img src="images/cc.jpg" class="ambition-picture">
+<img src="images/cc2.jpg" class="ambition-picture">
+</td>
+
+<td>
+<h2>My Ambition</h2>
+
+<p>
+One of my dreams is to become a flight attendant.
+I have always been interested in the opportunity
+to travel, explore different places and experience various cultures.
+</p>
+
+<p>
+I believe this career would allow me to meet people
+from different backgrounds, improve my communication
+skills and gain valuable experiences. I also hope
+to become more confident, independent and adaptable
+through this journey.
+</p>
+
+<p>
+Although I know this career comes with challenges
+and responsibilities, I am willing to work hard
+towards achieving my dream.
+</p>
+</td>
+</tr>
+</table>
+
+</div>
+
+</div>
+
+<!-- COPYRIGHT -->
+<div class="copyright">
+<p>
+© 2026 Yaya's Little Universe.
+All Rights Reserved.
+</p>
+
+<p>
+Best viewed in Google Chrome |
+Last Updated: November 2026
+</p>
+</div>
+
+<!-- BACK TO TOP BUTTON -->
+<button id="backToTop" title="Back to Top">
+↑
+</button>
+
+<!-- BACK TO TOP JAVASCRIPT -->
+<script>
+const backToTop = document.getElementById("backToTop");
+
+window.onscroll = function() {
+    if (document.documentElement.scrollTop > 200) {
+        backToTop.style.display = "block";
+    } else {
+        backToTop.style.display = "none";
+    }
+};
+
+backToTop.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+
+</body>
+</html>

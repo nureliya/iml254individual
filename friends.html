@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Friends</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND MUSIC -->
+<audio id="friendsMusic" autoplay>
+<source src="audio/graduation.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const music = document.getElementById("friendsMusic");
+music.volume = 0.2;
+</script>
+
+<!-- FLOATING STARS -->
+<div class="floating-stars">
+<span>✦</span>
+<span>✧</span>
+<span>✦</span>
+<span>✧</span>
+<span>✦</span>
+<span>✧</span>
+<span>✦</span>
+<span>✧</span>
+<span>✦</span>
+<span>✧</span>
+</div>
+
+<!-- HEADER -->
+<div class="friends-hero">
+
+<!-- NAVIGATION BAR -->
+<table width="85%" align="center" cellpadding="10" border="0">
+<tr>
+<td>
+<img src="images/gambarformal.jpeg" width="35" height="35" style="border-radius: 50%; object-fit: cover;">
+</td>
+<td><a href="index.html">HOME</a></td>
+<td><a href="about.html">ABOUT ME</a></td>
+<td><a href="interests.html">INTERESTS</a></td>
+<td><a href="education.html">EDUCATION</a></td>
+<td><a href="experience.html">EXPERIENCE</a></td>
+<td><a href="family.html">MY FAMILY</a></td>
+<td><a href="friends.html" class="active">MY FRIENDS</a></td>
+</tr>
+</table>
+
+<!-- PAGE TITLE -->
+<h1 class="friends-title">☘︎ Souls Along the Way ☘︎</h1>
+
+<p class="friends-intro">
+Different people, different chapters,
+but memories that will always stay.
+</p>
+
+<!-- FRIENDS PHOTO SLIDESHOW -->
+<div class="friends-slideshow">
+
+<div class="slideshow-frame">
+
+<img src="images/slide1.jpg" class="friends-slide active">
+<img src="images/slide2.jpg" class="friends-slide">
+<img src="images/slide3.jpg" class="friends-slide">
+<img src="images/slide4.jpg" class="friends-slide">
+<img src="images/slide5.jpg" class="friends-slide">
+<img src="images/slide6.jpg" class="friends-slide">
+<img src="images/slide7.jpg" class="friends-slide">
+<img src="images/slide8.jpg" class="friends-slide">
+<img src="images/slide9.jpg" class="friends-slide">
+<img src="images/slide10.jpg" class="friends-slide">
+
+</div>
+</div>
+
+</div>
+
+<!-- FRIENDS CONTENT -->
+<div class="friends-content">
+
+<h2 class="friends-heading">Different Chapters, Different Memories</h2>
+
+<p class="friends-description">
+Throughout my journey, I have met different people
+who have become part of my story. Each friendship
+has its own beginning, memories and special moments
+that I will always treasure.
+</p>
+
+<!-- SCHOOL FRIENDS -->
+
+<h2 class="friends-section-title">My School Friends</h2>
+
+<table width="100%" cellpadding="12" border="0">
+<tr>
+<td width="50%">
+<div class="friends-card">
+<img src="images/friendsbb.jpg" onclick="openFriendsProfile(this)">
+<h3 class="friends-card-name">Ain, Huda, Me, Tasha & Anis</h3>
+<p class="friends-click-text">Click the photo to read our story ♡</p>
+<div class="friends-hidden">
+<p>
+It all started in Form 4 when we were put in the same Accounting class. At first, there were only four of us before Tasha joined after transferring to our school. After that, it was hard to find one without the others. We went everywhere together and somehow got the nickname "The Diva Group" from our teachers. HAHAHA! The funny thing is, three out of five of us are actually introverts. Even after graduating, we still try to meet whenever everyone is free, especially during semester breaks. It's always nice catching up with these girls!
+</p>
+</div>
+</div>
+</td>
+
+<td width="50%">
+<div class="friends-card">
+<img src="images/babes.jpg" onclick="openFriendsProfile(this)">
+<h3 class="friends-card-name">Ain, Putri, Ainaa & Me</h3>
+<p class="friends-click-text">Click the photo to read our story ♡</p>
+<div class="friends-hidden">
+<p>
+I've known Ain and Ainaa since Form 1 because we were classmates. Putri joined our little circle around Form 3, and eventually, the four of us started spending more time together. We had quite a lot of memories throughout our school years. These days, we don't really talk as much as before, but we still catch up whenever we can. Ainaa is also my cousin, so I still get to see her quite often. HAHAHA!
+</p>
+</div>
+</div>
+</td>
+</tr>
+</table>
+
+
+<!-- UNIVERSITY FRIENDS -->
+
+<h2 class="friends-section-title">My University Friends</h2>
+
+<table width="100%" cellpadding="12" border="0">
+<tr>
+<td width="50%">
+<div class="friends-card">
+<img src="images/friendsuitmsi.jpg" onclick="openFriendsProfile(this)">
+<h3 class="friends-card-name">Effa, Me & Yaya</h3>
+<p class="friends-click-text">Click the photo to read our story ♡</p>
+<div class="friends-hidden">
+<p>
+I got to know Effa and Yaya during my pre-diploma days. At first, I didn't really have any friends because everything was new to me. Then, we ended up in the same group for an assignment, and that's how our little trio started. We did almost everything together, from working on assignments to going out. One of my favourite memories was our little trip to Penang before finishing pre-diploma, with Yaya as our driver. HAHAHA! We also had one last meet-up in Kuala Lumpur before continuing our diploma studies. It's been quite some time since then!
+</p>
+</div>
+</div>
+</td>
+
+<td width="50%">
+<div class="friends-card">
+<img src="images/friendsuitmk.jpg" onclick="openFriendsProfile(this)">
+<h3 class="friends-card-name">Dhija, Me, Rai & Zaf</h3>
+<p class="friends-click-text">Click the photo to read our story ♡</p>
+<div class="friends-hidden">
+<p>
+I first got close to Rai through our co-curricular activities. Through her, I got to know Zaf, and later on, I became closer to Dhija too. Somehow, the four of us ended up doing almost everything together. We would go out for food, attend classes and hang out whenever we had free time. One of our favourite memories was our trip to Langkawi, where we stayed at Zaf's aunt's house. We've been through quite a few semesters together, and there's definitely been a lot of memories along the way. HAHAHA!
+</p>
+</div>
+</div>
+</td>
+</tr>
+</table>
+
+<!-- ONLINE FRIEND -->
+
+<h2 class="friends-section-title">My Online Friend</h2>
+
+<div class="friends-card online-friend-card">
+<img src="images/eryka.jpg" class="online-friend-picture" onclick="openFriendsProfile(this)">
+<h3 class="friends-card-name">Me & Eryka</h3>
+<p class="friends-click-text">Click the photo to read our story ♡</p>
+<div class="friends-hidden">
+<p>
+Funny how a random Instagram encounter back in 2021 turned into a friendship like this. Eryka is a year older than me and has also become quite close to my sister. Even though she lives in Kuala Lumpur and we've only met three times, we still keep in touch quite often. She's someone I can tell all my stories and random gossip to. HAHAHA! She also loves treating us whenever we go out. One of my favourite moments was when she surprised me for my birthday during our latest meet-up at K Fry. I was honestly so embarrassed, but it was such a sweet surprise!
+</p>
+</div>
+</div>
+
+<!-- FRIENDS PROFILE POPUP -->
+
+<div id="friendsModal" class="friends-modal">
+<div class="friends-modal-content">
+<button class="friends-close" onclick="closeFriendsProfile()">×</button>
+<img id="friendsModalImage" src="">
+<div class="friends-modal-text">
+<h2 id="friendsModalTitle"></h2>
+<p id="friendsModalDescription"></p>
+</div>
+</div>
+
+</div>
+
+<!-- CLOSING MESSAGE -->
+<div class="friends-ending">
+
+<h2>Song Choice</h2>
+
+<p>
+In the background, you'll hear "Graduation" by NCT DREAM, a song about growing up, embracing new beginnings, and cherishing the memories we make along the way. It reminds us that even as people move forward and paths begin to change, the moments we shared will always hold a special place in our hearts.</p>
+
+</div>
+
+</div>
+
+<!-- COPYRIGHT -->
+<div class="copyright">
+<p>
+© 2026 Yaya's Little Universe.
+All Rights Reserved.
+</p>
+<p>
+Best viewed in Google Chrome |
+Last Updated: November 2026
+</p>
+</div>
+
+<!-- BACK TO TOP BUTTON -->
+<button id="backToTop" title="Back to Top">
+↑
+</button>
+
+<!-- BACK TO TOP JAVASCRIPT -->
+<script>
+
+const backToTop = document.getElementById("backToTop");
+
+window.onscroll = function() {
+    if (document.documentElement.scrollTop > 200) {
+        backToTop.style.display = "block";
+    } else {
+        backToTop.style.display = "none";
+    }
+};
+
+backToTop.addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+</script>
+
+<script>
+
+let currentSlide = 0;
+const slides = document.querySelectorAll(".friends-slide");
+
+function showNextSlide() {
+    slides[currentSlide].classList.remove("active");
+
+    currentSlide++;
+
+    if (currentSlide >= slides.length) {
+        currentSlide = 0;
+    }
+
+    slides[currentSlide].classList.add("active");
+}
+
+setInterval(showNextSlide, 4000);
+
+</script>
+
+<script>
+
+/* OPEN FRIENDS PROFILE */
+function openFriendsProfile(image) {
+
+    const card = image.parentElement;
+
+    const name = card.querySelector(".friends-card-name").innerText;
+
+    const description = card.querySelector(".friends-hidden p").innerText;
+
+    document.getElementById("friendsModalImage").src = image.src;
+
+    document.getElementById("friendsModalTitle").innerText = name;
+
+    document.getElementById("friendsModalDescription").innerText = description;
+
+    document.getElementById("friendsModal").style.display = "flex";
+}
+
+
+/* CLOSE FRIENDS PROFILE */
+function closeFriendsProfile() {
+
+    document.getElementById("friendsModal").style.display = "none";
+
+}
+
+
+/* CLOSE WHEN CLICK OUTSIDE */
+document.getElementById("friendsModal").addEventListener("click", function(event) {
+
+    if (event.target === this) {
+        closeFriendsProfile();
+    }
+
+});
+
+</script>
+
+</body>
+</html>
